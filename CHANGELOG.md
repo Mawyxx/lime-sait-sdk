@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.1.0] - 2026-11-03
+
+### Changed
+
+- Python floor raised to **3.11+** (aligned with the MCP v2 ecosystem).
+- `httpx` floor raised to `>=0.28,<1`; no MCP dependency is introduced.
+- Publishing is tag-only (`v*`) through PyPI OIDC trusted publishing; the
+  `workflow_dispatch` bypass was removed (ADR 0210).
+
 ## [2.0.6] - 2026-09-24
 
 ### Security
