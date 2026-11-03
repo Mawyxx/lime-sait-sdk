@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.1.1] - 2026-11-03
+
+### Fixed
+
+- `lime_sites.__version__` now matches the distribution version (`2.1.1`).
+  The 2.1.0 wheel shipped `__version__ = "2.0.6"` even though its metadata said
+  2.1.0; a parity test now guards the module/package version invariant (A21).
+
 ## [2.1.0] - 2026-11-03
 
 ### Changed

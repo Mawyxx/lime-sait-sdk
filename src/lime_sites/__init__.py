@@ -17,7 +17,7 @@ from lime_sites._types import (
     PassportVerificationResult,
 )
 
-__version__ = "2.0.6"
+__version__ = "2.1.1"
 
 __all__ = [
     "ApiError",
